@@ -1,0 +1,5835 @@
+[
+  {
+    "case_id": "MC001",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 3526,
+      "thickness_mm": 157,
+      "concrete_grade": "C30",
+      "environment_class": "IIa",
+      "cover_mm": 27,
+      "rebar_spacing_mm": 106,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC002",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 4818,
+      "thickness_mm": 197,
+      "concrete_grade": "C25",
+      "environment_class": "III",
+      "cover_mm": 21,
+      "rebar_spacing_mm": 103,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC003",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3214,
+      "thickness_mm": 134,
+      "concrete_grade": "C40",
+      "environment_class": "III",
+      "cover_mm": 27,
+      "rebar_spacing_mm": 230,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC004",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 5508,
+      "thickness_mm": 191,
+      "concrete_grade": "C35",
+      "environment_class": "IIa",
+      "cover_mm": 33,
+      "rebar_spacing_mm": 151,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC005",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 2609,
+      "thickness_mm": 133,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 32,
+      "rebar_spacing_mm": 171,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC006",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 5705,
+      "thickness_mm": 178,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 34,
+      "rebar_spacing_mm": 176,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC007",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4974,
+      "thickness_mm": 155,
+      "concrete_grade": "C30",
+      "environment_class": "IIb",
+      "cover_mm": 53,
+      "rebar_spacing_mm": 97,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC008",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3585,
+      "thickness_mm": 162,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 27,
+      "rebar_spacing_mm": 177,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC009",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 3066,
+      "thickness_mm": 169,
+      "concrete_grade": "C30",
+      "environment_class": "IIb",
+      "cover_mm": 46,
+      "rebar_spacing_mm": 148,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC010",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 4895,
+      "thickness_mm": 209,
+      "concrete_grade": "C30",
+      "environment_class": "IIa",
+      "cover_mm": 37,
+      "rebar_spacing_mm": 121,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC011",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 5021,
+      "thickness_mm": 164,
+      "concrete_grade": "C25",
+      "environment_class": "IIa",
+      "cover_mm": 30,
+      "rebar_spacing_mm": 138,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC012",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4043,
+      "thickness_mm": 171,
+      "concrete_grade": "C30",
+      "environment_class": "IIb",
+      "cover_mm": 37,
+      "rebar_spacing_mm": 225,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC013",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 5084,
+      "thickness_mm": 170,
+      "concrete_grade": "C40",
+      "environment_class": "III",
+      "cover_mm": 32,
+      "rebar_spacing_mm": 116,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC014",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4699,
+      "thickness_mm": 148,
+      "concrete_grade": "C40",
+      "environment_class": "IIb",
+      "cover_mm": 53,
+      "rebar_spacing_mm": 229,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC015",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 2966,
+      "thickness_mm": 163,
+      "concrete_grade": "C25",
+      "environment_class": "III",
+      "cover_mm": 22,
+      "rebar_spacing_mm": 108,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC016",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 5187,
+      "thickness_mm": 160,
+      "concrete_grade": "C25",
+      "environment_class": "III",
+      "cover_mm": 39,
+      "rebar_spacing_mm": 178,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC017",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4567,
+      "thickness_mm": 178,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 52,
+      "rebar_spacing_mm": 109,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC018",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 5548,
+      "thickness_mm": 206,
+      "concrete_grade": "C35",
+      "environment_class": "IIb",
+      "cover_mm": 38,
+      "rebar_spacing_mm": 191,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC019",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3478,
+      "thickness_mm": 149,
+      "concrete_grade": "C25",
+      "environment_class": "IIa",
+      "cover_mm": 36,
+      "rebar_spacing_mm": 240,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC020",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 3026,
+      "thickness_mm": 193,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 40,
+      "rebar_spacing_mm": 233,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC021",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 2858,
+      "thickness_mm": 171,
+      "concrete_grade": "C30",
+      "environment_class": "IIb",
+      "cover_mm": 44,
+      "rebar_spacing_mm": 94,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC022",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 2750,
+      "thickness_mm": 176,
+      "concrete_grade": "C30",
+      "environment_class": "III",
+      "cover_mm": 22,
+      "rebar_spacing_mm": 112,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC023",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3307,
+      "thickness_mm": 105,
+      "concrete_grade": "C30",
+      "environment_class": "III",
+      "cover_mm": 26,
+      "rebar_spacing_mm": 159,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S01（住宅楼板最小厚度要求）"
+  },
+  {
+    "case_id": "MC024",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 2646,
+      "thickness_mm": 84,
+      "concrete_grade": "C30",
+      "environment_class": "III",
+      "cover_mm": 23,
+      "rebar_spacing_mm": 137,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S01（住宅楼板最小厚度要求）"
+  },
+  {
+    "case_id": "MC025",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 2646,
+      "thickness_mm": 84,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 22,
+      "rebar_spacing_mm": 138,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S01（住宅楼板最小厚度要求）"
+  },
+  {
+    "case_id": "MC026",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 2690,
+      "thickness_mm": 137,
+      "concrete_grade": "C40",
+      "environment_class": "IIa",
+      "cover_mm": 28,
+      "rebar_spacing_mm": 134,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S02（屋面楼板最小厚度要求）"
+  },
+  {
+    "case_id": "MC027",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 3395,
+      "thickness_mm": 130,
+      "concrete_grade": "C30",
+      "environment_class": "III",
+      "cover_mm": 33,
+      "rebar_spacing_mm": 104,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S02（屋面楼板最小厚度要求）"
+  },
+  {
+    "case_id": "MC028",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4095,
+      "thickness_mm": 130,
+      "concrete_grade": "C25",
+      "environment_class": "III",
+      "cover_mm": 34,
+      "rebar_spacing_mm": 247,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S02（屋面楼板最小厚度要求）"
+  },
+  {
+    "case_id": "MC029",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 2847,
+      "thickness_mm": 144,
+      "concrete_grade": "C30",
+      "environment_class": "IIa",
+      "cover_mm": 26,
+      "rebar_spacing_mm": 217,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S03（停车楼板最小厚度要求）"
+  },
+  {
+    "case_id": "MC030",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 3540,
+      "thickness_mm": 147,
+      "concrete_grade": "C25",
+      "environment_class": "III",
+      "cover_mm": 27,
+      "rebar_spacing_mm": 193,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S03（停车楼板最小厚度要求）"
+  },
+  {
+    "case_id": "MC031",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 2591,
+      "thickness_mm": 145,
+      "concrete_grade": "C40",
+      "environment_class": "IIa",
+      "cover_mm": 25,
+      "rebar_spacing_mm": 204,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S03（停车楼板最小厚度要求）"
+  },
+  {
+    "case_id": "MC032",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 2640,
+      "thickness_mm": 175,
+      "concrete_grade": "C20",
+      "environment_class": "IIa",
+      "cover_mm": 32,
+      "rebar_spacing_mm": 179,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S04（楼板混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC033",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 3568,
+      "thickness_mm": 199,
+      "concrete_grade": "C20",
+      "environment_class": "III",
+      "cover_mm": 37,
+      "rebar_spacing_mm": 119,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S04（楼板混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC034",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 2639,
+      "thickness_mm": 138,
+      "concrete_grade": "C20",
+      "environment_class": "I",
+      "cover_mm": 30,
+      "rebar_spacing_mm": 92,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S04（楼板混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC035",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 6384,
+      "thickness_mm": 180,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 25,
+      "rebar_spacing_mm": 232,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S05（楼板跨厚比限值）"
+  },
+  {
+    "case_id": "MC036",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 7529,
+      "thickness_mm": 205,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 38,
+      "rebar_spacing_mm": 228,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S05（楼板跨厚比限值）"
+  },
+  {
+    "case_id": "MC037",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 5737,
+      "thickness_mm": 159,
+      "concrete_grade": "C30",
+      "environment_class": "IIb",
+      "cover_mm": 43,
+      "rebar_spacing_mm": 160,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S05（楼板跨厚比限值）"
+  },
+  {
+    "case_id": "MC038",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 5151,
+      "thickness_mm": 165,
+      "concrete_grade": "C35",
+      "environment_class": "IIb",
+      "cover_mm": 15,
+      "rebar_spacing_mm": 98,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S06（IIb等耐久环境保护层厚度要求）"
+  },
+  {
+    "case_id": "MC039",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 2700,
+      "thickness_mm": 179,
+      "concrete_grade": "C35",
+      "environment_class": "IIb",
+      "cover_mm": 26,
+      "rebar_spacing_mm": 113,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S06（IIb等耐久环境保护层厚度要求）"
+  },
+  {
+    "case_id": "MC040",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3913,
+      "thickness_mm": 176,
+      "concrete_grade": "C40",
+      "environment_class": "IIb",
+      "cover_mm": 24,
+      "rebar_spacing_mm": 219,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S06（IIb等耐久环境保护层厚度要求）"
+  },
+  {
+    "case_id": "MC041",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 5135,
+      "thickness_mm": 201,
+      "concrete_grade": "C30",
+      "environment_class": "IIb",
+      "cover_mm": 38,
+      "rebar_spacing_mm": 53,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S07（楼板钢筋间距限值）"
+  },
+  {
+    "case_id": "MC042",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 3804,
+      "thickness_mm": 158,
+      "concrete_grade": "C35",
+      "environment_class": "IIa",
+      "cover_mm": 40,
+      "rebar_spacing_mm": 65,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S07（楼板钢筋间距限值）"
+  },
+  {
+    "case_id": "MC043",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3533,
+      "thickness_mm": 160,
+      "concrete_grade": "C35",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 70,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S07（楼板钢筋间距限值）"
+  },
+  {
+    "case_id": "MC044",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3969,
+      "thickness_mm": 126,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 23,
+      "rebar_spacing_mm": 118,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S08（高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC045",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4032,
+      "thickness_mm": 128,
+      "concrete_grade": "C35",
+      "environment_class": "IIa",
+      "cover_mm": 21,
+      "rebar_spacing_mm": 173,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S08（高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC046",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 2821,
+      "thickness_mm": 129,
+      "concrete_grade": "C40",
+      "environment_class": "IIb",
+      "cover_mm": 52,
+      "rebar_spacing_mm": 238,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S08（高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC047",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 6388,
+      "thickness_mm": 175,
+      "concrete_grade": "C20",
+      "environment_class": "IIb",
+      "cover_mm": 18,
+      "rebar_spacing_mm": 284,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S04|S05|S06|S07（楼板混凝土强度等级下限；楼板跨厚比限值；IIb等耐久环境保护层厚度要求；楼板钢筋间距限值）"
+  },
+  {
+    "case_id": "MC048",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3311,
+      "thickness_mm": 92,
+      "concrete_grade": "C20",
+      "environment_class": "IIa",
+      "cover_mm": 34,
+      "rebar_spacing_mm": 158,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S01|S04|S05|S08（住宅楼板最小厚度要求；楼板混凝土强度等级下限；楼板跨厚比限值；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC049",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3879,
+      "thickness_mm": 91,
+      "concrete_grade": "C40",
+      "environment_class": "IIb",
+      "cover_mm": 46,
+      "rebar_spacing_mm": 217,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S01|S05|S08（住宅楼板最小厚度要求；楼板跨厚比限值；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC050",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3846,
+      "thickness_mm": 107,
+      "concrete_grade": "C20",
+      "environment_class": "IIb",
+      "cover_mm": 48,
+      "rebar_spacing_mm": 293,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S01|S04|S05|S07|S08（住宅楼板最小厚度要求；楼板混凝土强度等级下限；楼板跨厚比限值；楼板钢筋间距限值；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC051",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4336,
+      "thickness_mm": 112,
+      "concrete_grade": "C35",
+      "environment_class": "III",
+      "cover_mm": 22,
+      "rebar_spacing_mm": 239,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S01|S05|S08（住宅楼板最小厚度要求；楼板跨厚比限值；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC052",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 6290,
+      "thickness_mm": 129,
+      "concrete_grade": "C20",
+      "environment_class": "IIa",
+      "cover_mm": 26,
+      "rebar_spacing_mm": 250,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S02|S04|S05|S08（屋面楼板最小厚度要求；楼板混凝土强度等级下限；楼板跨厚比限值；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC053",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 5803,
+      "thickness_mm": 158,
+      "concrete_grade": "C20",
+      "environment_class": "IIb",
+      "cover_mm": 17,
+      "rebar_spacing_mm": 278,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S04|S05|S06|S07（楼板混凝土强度等级下限；楼板跨厚比限值；IIb等耐久环境保护层厚度要求；楼板钢筋间距限值）"
+  },
+  {
+    "case_id": "MC054",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 2782,
+      "thickness_mm": 95,
+      "concrete_grade": "C30",
+      "environment_class": "IIa",
+      "cover_mm": 29,
+      "rebar_spacing_mm": 130,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S01|S08（住宅楼板最小厚度要求；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC055",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 4265,
+      "thickness_mm": 204,
+      "concrete_grade": "C20",
+      "environment_class": "IIb",
+      "cover_mm": 15,
+      "rebar_spacing_mm": 317,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S04|S06|S07（楼板混凝土强度等级下限；IIb等耐久环境保护层厚度要求；楼板钢筋间距限值）"
+  },
+  {
+    "case_id": "MC056",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3296,
+      "thickness_mm": 109,
+      "concrete_grade": "C20",
+      "environment_class": "IIb",
+      "cover_mm": 31,
+      "rebar_spacing_mm": 295,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S01|S04|S06|S07|S08（住宅楼板最小厚度要求；楼板混凝土强度等级下限；IIb等耐久环境保护层厚度要求；楼板钢筋间距限值；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC057",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4028,
+      "thickness_mm": 97,
+      "concrete_grade": "C40",
+      "environment_class": "IIb",
+      "cover_mm": 30,
+      "rebar_spacing_mm": 120,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S01|S05|S06|S08（住宅楼板最小厚度要求；楼板跨厚比限值；IIb等耐久环境保护层厚度要求；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC058",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 5322,
+      "thickness_mm": 89,
+      "concrete_grade": "C20",
+      "environment_class": "IIb",
+      "cover_mm": 42,
+      "rebar_spacing_mm": 274,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S01|S04|S05|S07（住宅楼板最小厚度要求；楼板混凝土强度等级下限；楼板跨厚比限值；楼板钢筋间距限值）"
+  },
+  {
+    "case_id": "MC059",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4900,
+      "thickness_mm": 140,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 35,
+      "rebar_spacing_mm": 80,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC060",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4550,
+      "thickness_mm": 130,
+      "concrete_grade": "C25",
+      "environment_class": "IIa",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 250,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC061",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 5250,
+      "thickness_mm": 150,
+      "concrete_grade": "C25",
+      "environment_class": "IIa",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 80,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC062",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4550,
+      "thickness_mm": 130,
+      "concrete_grade": "C25",
+      "environment_class": "IIa",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 80,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC063",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 5250,
+      "thickness_mm": 150,
+      "concrete_grade": "C25",
+      "environment_class": "IIa",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 80,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC064",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4900,
+      "thickness_mm": 140,
+      "concrete_grade": "C25",
+      "environment_class": "IIa",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 250,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC065",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 5250,
+      "thickness_mm": 150,
+      "concrete_grade": "C25",
+      "environment_class": "IIa",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 80,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC066",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4900,
+      "thickness_mm": 140,
+      "concrete_grade": "C25",
+      "environment_class": "IIa",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 80,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC067",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4900,
+      "thickness_mm": 140,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 35,
+      "rebar_spacing_mm": 250,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC068",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 5250,
+      "thickness_mm": 150,
+      "concrete_grade": "C25",
+      "environment_class": "IIa",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 80,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC069",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 4013,
+      "thickness_mm": null,
+      "concrete_grade": "C40",
+      "environment_class": "I",
+      "cover_mm": 22,
+      "rebar_spacing_mm": 114,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "thickness_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC070",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3176,
+      "thickness_mm": 130,
+      "concrete_grade": "C40",
+      "environment_class": null,
+      "cover_mm": 41,
+      "rebar_spacing_mm": 163,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "environment_class",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC071",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": null,
+      "span_mm": 3433,
+      "thickness_mm": 157,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 35,
+      "rebar_spacing_mm": 218,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "use_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC072",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": null,
+      "span_mm": 5069,
+      "thickness_mm": 154,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 131,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "use_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC073",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 2917,
+      "thickness_mm": 159,
+      "concrete_grade": "C30",
+      "environment_class": null,
+      "cover_mm": 23,
+      "rebar_spacing_mm": 199,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "environment_class",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC074",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 3070,
+      "thickness_mm": null,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 38,
+      "rebar_spacing_mm": 159,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "thickness_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC075",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": null,
+      "span_mm": 2711,
+      "thickness_mm": 200,
+      "concrete_grade": "C35",
+      "environment_class": "IIa",
+      "cover_mm": 23,
+      "rebar_spacing_mm": 233,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "use_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC076",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 3822,
+      "thickness_mm": 200,
+      "concrete_grade": "C25",
+      "environment_class": null,
+      "cover_mm": 31,
+      "rebar_spacing_mm": 209,
+      "seismic_intensity": 6
+    },
+    "missing_fields": "environment_class",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC077",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5451,
+      "section_width_mm": 307,
+      "section_height_mm": 667,
+      "concrete_grade": "C45",
+      "stirrup_spacing_mm": 87,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC078",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6883,
+      "section_width_mm": 317,
+      "section_height_mm": 612,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 102,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC079",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8405,
+      "section_width_mm": 269,
+      "section_height_mm": 583,
+      "concrete_grade": "C45",
+      "stirrup_spacing_mm": 135,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC080",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8782,
+      "section_width_mm": 268,
+      "section_height_mm": 637,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 65,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC081",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6542,
+      "section_width_mm": 315,
+      "section_height_mm": 675,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 152,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC082",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7899,
+      "section_width_mm": 297,
+      "section_height_mm": 621,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 91,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC083",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8885,
+      "section_width_mm": 246,
+      "section_height_mm": 533,
+      "concrete_grade": "C45",
+      "stirrup_spacing_mm": 82,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC084",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8667,
+      "section_width_mm": 287,
+      "section_height_mm": 516,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 151,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC085",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5441,
+      "section_width_mm": 248,
+      "section_height_mm": 582,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 86,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC086",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7401,
+      "section_width_mm": 261,
+      "section_height_mm": 592,
+      "concrete_grade": "C45",
+      "stirrup_spacing_mm": 137,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC087",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8647,
+      "section_width_mm": 275,
+      "section_height_mm": 528,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 168,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC088",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6396,
+      "section_width_mm": 348,
+      "section_height_mm": 528,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC089",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7574,
+      "section_width_mm": 308,
+      "section_height_mm": 538,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 169,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC090",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7258,
+      "section_width_mm": 278,
+      "section_height_mm": 519,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 67,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC091",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8354,
+      "section_width_mm": 280,
+      "section_height_mm": 499,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 72,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC092",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6286,
+      "section_width_mm": 323,
+      "section_height_mm": 639,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 92,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC093",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8810,
+      "section_width_mm": 275,
+      "section_height_mm": 499,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 102,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC094",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6638,
+      "section_width_mm": 336,
+      "section_height_mm": 453,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 85,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC095",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5623,
+      "section_width_mm": 274,
+      "section_height_mm": 591,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 93,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC096",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8974,
+      "section_width_mm": 272,
+      "section_height_mm": 792,
+      "concrete_grade": "C45",
+      "stirrup_spacing_mm": 136,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC097",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5119,
+      "section_width_mm": 213,
+      "section_height_mm": 316,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 94,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01（框架梁截面高度下限）"
+  },
+  {
+    "case_id": "MC098",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7041,
+      "section_width_mm": 218,
+      "section_height_mm": 444,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 69,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01（框架梁截面高度下限）"
+  },
+  {
+    "case_id": "MC099",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5783,
+      "section_width_mm": 263,
+      "section_height_mm": 357,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 157,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01（框架梁截面高度下限）"
+  },
+  {
+    "case_id": "MC100",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8577,
+      "section_width_mm": 195,
+      "section_height_mm": 583,
+      "concrete_grade": "C45",
+      "stirrup_spacing_mm": 118,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B02（框架梁截面宽度下限）"
+  },
+  {
+    "case_id": "MC101",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7156,
+      "section_width_mm": 147,
+      "section_height_mm": 528,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 73,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B02（框架梁截面宽度下限）"
+  },
+  {
+    "case_id": "MC102",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6483,
+      "section_width_mm": 190,
+      "section_height_mm": 619,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 71,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B02（框架梁截面宽度下限）"
+  },
+  {
+    "case_id": "MC103",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5707,
+      "section_width_mm": 200,
+      "section_height_mm": 490,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 168,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B03（梁混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC104",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6592,
+      "section_width_mm": 259,
+      "section_height_mm": 458,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 169,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B03（梁混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC105",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5691,
+      "section_width_mm": 259,
+      "section_height_mm": 625,
+      "concrete_grade": "C20",
+      "stirrup_spacing_mm": 87,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B03（梁混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC106",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 9206,
+      "section_width_mm": 238,
+      "section_height_mm": 507,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 64,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B04（梁跨高比限值）"
+  },
+  {
+    "case_id": "MC107",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 12025,
+      "section_width_mm": 278,
+      "section_height_mm": 652,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 95,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B04（梁跨高比限值）"
+  },
+  {
+    "case_id": "MC108",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 9577,
+      "section_width_mm": 303,
+      "section_height_mm": 527,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 136,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B04（梁跨高比限值）"
+  },
+  {
+    "case_id": "MC109",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7849,
+      "section_width_mm": 310,
+      "section_height_mm": 460,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 212,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B05（梁箍筋间距限值）"
+  },
+  {
+    "case_id": "MC110",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8161,
+      "section_width_mm": 347,
+      "section_height_mm": 664,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 206,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B05（梁箍筋间距限值）"
+  },
+  {
+    "case_id": "MC111",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7327,
+      "section_width_mm": 313,
+      "section_height_mm": 582,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 256,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B05（梁箍筋间距限值）"
+  },
+  {
+    "case_id": "MC112",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5773,
+      "section_width_mm": 289,
+      "section_height_mm": 570,
+      "concrete_grade": "C45",
+      "stirrup_spacing_mm": 121,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B06（抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC113",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6750,
+      "section_width_mm": 326,
+      "section_height_mm": 555,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 159,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B06（抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC114",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5760,
+      "section_width_mm": 264,
+      "section_height_mm": 530,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 170,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B06（抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC115",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7292,
+      "section_width_mm": 213,
+      "section_height_mm": 368,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 280,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01|B04|B05|B06（框架梁截面高度下限；梁跨高比限值；梁箍筋间距限值；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC116",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6579,
+      "section_width_mm": 172,
+      "section_height_mm": 441,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 221,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01|B02|B05|B06（框架梁截面高度下限；框架梁截面宽度下限；梁箍筋间距限值；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC117",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8846,
+      "section_width_mm": 181,
+      "section_height_mm": 683,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 141,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B02|B03|B06（框架梁截面宽度下限；梁混凝土强度等级下限；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC118",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7270,
+      "section_width_mm": 184,
+      "section_height_mm": 387,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 110,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01|B02|B03|B04|B06（框架梁截面高度下限；框架梁截面宽度下限；梁混凝土强度等级下限；梁跨高比限值；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC119",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6558,
+      "section_width_mm": 178,
+      "section_height_mm": 635,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 251,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B02|B03|B05|B06（框架梁截面宽度下限；梁混凝土强度等级下限；梁箍筋间距限值；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC120",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8256,
+      "section_width_mm": 346,
+      "section_height_mm": 511,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 300,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B03|B05|B06（梁混凝土强度等级下限；梁箍筋间距限值；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC121",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8723,
+      "section_width_mm": 298,
+      "section_height_mm": 547,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 166,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B03|B06（梁混凝土强度等级下限；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC122",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5808,
+      "section_width_mm": 199,
+      "section_height_mm": 386,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 193,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01|B02|B03|B06（框架梁截面高度下限；框架梁截面宽度下限；梁混凝土强度等级下限；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC123",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5728,
+      "section_width_mm": 284,
+      "section_height_mm": 360,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 290,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01|B03|B05|B06（框架梁截面高度下限；梁混凝土强度等级下限；梁箍筋间距限值；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC124",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6331,
+      "section_width_mm": 125,
+      "section_height_mm": 307,
+      "concrete_grade": "C45",
+      "stirrup_spacing_mm": 251,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01|B02|B04|B05|B06（框架梁截面高度下限；框架梁截面宽度下限；梁跨高比限值；梁箍筋间距限值；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC125",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC126",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC127",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC128",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC129",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC130",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC131",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC132",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC133",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6096,
+      "section_width_mm": 220,
+      "section_height_mm": null,
+      "concrete_grade": "C45",
+      "stirrup_spacing_mm": 91,
+      "seismic_grade": 2
+    },
+    "missing_fields": "section_height_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC134",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5986,
+      "section_width_mm": 318,
+      "section_height_mm": null,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 112,
+      "seismic_grade": 4
+    },
+    "missing_fields": "section_height_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC135",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 5438,
+      "section_width_mm": 319,
+      "section_height_mm": 680,
+      "concrete_grade": null,
+      "stirrup_spacing_mm": 64,
+      "seismic_grade": 2
+    },
+    "missing_fields": "concrete_grade",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC136",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6815,
+      "section_width_mm": 276,
+      "section_height_mm": 600,
+      "concrete_grade": null,
+      "stirrup_spacing_mm": 138,
+      "seismic_grade": 3
+    },
+    "missing_fields": "concrete_grade",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC137",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6215,
+      "section_width_mm": 323,
+      "section_height_mm": null,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 84,
+      "seismic_grade": 2
+    },
+    "missing_fields": "section_height_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC138",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6870,
+      "section_width_mm": 275,
+      "section_height_mm": 597,
+      "concrete_grade": null,
+      "stirrup_spacing_mm": 85,
+      "seismic_grade": 1
+    },
+    "missing_fields": "concrete_grade",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC139",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 304,
+      "section_depth_mm": 589,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 3.73,
+      "stirrup_spacing_mm": 186,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC140",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 446,
+      "section_depth_mm": 417,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 3.41,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC141",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 397,
+      "section_depth_mm": 428,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 2.88,
+      "stirrup_spacing_mm": 79,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC142",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 525,
+      "section_depth_mm": 317,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 2.09,
+      "stirrup_spacing_mm": 65,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC143",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 451,
+      "section_depth_mm": 467,
+      "concrete_grade": "C45",
+      "longitudinal_rebar_ratio_percent": 1.53,
+      "stirrup_spacing_mm": 94,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC144",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 487,
+      "section_depth_mm": 571,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 3.74,
+      "stirrup_spacing_mm": 76,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC145",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 546,
+      "section_depth_mm": 451,
+      "concrete_grade": "C40",
+      "longitudinal_rebar_ratio_percent": 3.41,
+      "stirrup_spacing_mm": 89,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC146",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 372,
+      "section_depth_mm": 415,
+      "concrete_grade": "C45",
+      "longitudinal_rebar_ratio_percent": 3.9,
+      "stirrup_spacing_mm": 91,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC147",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 502,
+      "section_depth_mm": 307,
+      "concrete_grade": "C40",
+      "longitudinal_rebar_ratio_percent": 2.61,
+      "stirrup_spacing_mm": 127,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC148",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 434,
+      "section_depth_mm": 599,
+      "concrete_grade": "C45",
+      "longitudinal_rebar_ratio_percent": 3.47,
+      "stirrup_spacing_mm": 93,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC149",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 419,
+      "section_depth_mm": 541,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.86,
+      "stirrup_spacing_mm": 197,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC150",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 413,
+      "section_depth_mm": 332,
+      "concrete_grade": "C45",
+      "longitudinal_rebar_ratio_percent": 3.73,
+      "stirrup_spacing_mm": 163,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC151",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 509,
+      "section_depth_mm": 359,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 1.14,
+      "stirrup_spacing_mm": 79,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC152",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 552,
+      "section_depth_mm": 359,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 1.7,
+      "stirrup_spacing_mm": 84,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC153",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 532,
+      "section_depth_mm": 489,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 2.26,
+      "stirrup_spacing_mm": 86,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC154",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 350,
+      "section_depth_mm": 550,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 2.22,
+      "stirrup_spacing_mm": 84,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC155",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 489,
+      "section_depth_mm": 411,
+      "concrete_grade": "C45",
+      "longitudinal_rebar_ratio_percent": 2.33,
+      "stirrup_spacing_mm": 83,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC156",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 350,
+      "section_depth_mm": 488,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 3.71,
+      "stirrup_spacing_mm": 87,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC157",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 503,
+      "section_depth_mm": 441,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 3.9,
+      "stirrup_spacing_mm": 91,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC158",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 408,
+      "section_depth_mm": 310,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 3.36,
+      "stirrup_spacing_mm": 68,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC159",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 227,
+      "section_depth_mm": 405,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 3.49,
+      "stirrup_spacing_mm": 97,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01（柱最小边长要求）"
+  },
+  {
+    "case_id": "MC160",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 218,
+      "section_depth_mm": 468,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 3.37,
+      "stirrup_spacing_mm": 77,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01（柱最小边长要求）"
+  },
+  {
+    "case_id": "MC161",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 216,
+      "section_depth_mm": 576,
+      "concrete_grade": "C40",
+      "longitudinal_rebar_ratio_percent": 3.4,
+      "stirrup_spacing_mm": 61,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01（柱最小边长要求）"
+  },
+  {
+    "case_id": "MC162",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 307,
+      "section_depth_mm": 483,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 2.77,
+      "stirrup_spacing_mm": 71,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C02（柱混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC163",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 326,
+      "section_depth_mm": 364,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 2.58,
+      "stirrup_spacing_mm": 90,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C02（柱混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC164",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 485,
+      "section_depth_mm": 562,
+      "concrete_grade": "C20",
+      "longitudinal_rebar_ratio_percent": 1.33,
+      "stirrup_spacing_mm": 99,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C02（柱混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC165",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 566,
+      "section_depth_mm": 454,
+      "concrete_grade": "C45",
+      "longitudinal_rebar_ratio_percent": 0.99,
+      "stirrup_spacing_mm": 63,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C03（柱纵向钢筋配筋率下限）"
+  },
+  {
+    "case_id": "MC166",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 505,
+      "section_depth_mm": 518,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 0.92,
+      "stirrup_spacing_mm": 89,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C03（柱纵向钢筋配筋率下限）"
+  },
+  {
+    "case_id": "MC167",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 464,
+      "section_depth_mm": 375,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 0.99,
+      "stirrup_spacing_mm": 128,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C03（柱纵向钢筋配筋率下限）"
+  },
+  {
+    "case_id": "MC168",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 571,
+      "section_depth_mm": 450,
+      "concrete_grade": "C45",
+      "longitudinal_rebar_ratio_percent": 5.19,
+      "stirrup_spacing_mm": 92,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C04（柱纵向钢筋配筋率上限/过密控制）"
+  },
+  {
+    "case_id": "MC169",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 358,
+      "section_depth_mm": 582,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 4.52,
+      "stirrup_spacing_mm": 86,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C04（柱纵向钢筋配筋率上限/过密控制）"
+  },
+  {
+    "case_id": "MC170",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 532,
+      "section_depth_mm": 504,
+      "concrete_grade": "C45",
+      "longitudinal_rebar_ratio_percent": 4.48,
+      "stirrup_spacing_mm": 134,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C04（柱纵向钢筋配筋率上限/过密控制）"
+  },
+  {
+    "case_id": "MC171",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 430,
+      "section_depth_mm": 491,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 3.06,
+      "stirrup_spacing_mm": 212,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C05（柱箍筋间距限值）"
+  },
+  {
+    "case_id": "MC172",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 347,
+      "section_depth_mm": 521,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 3.23,
+      "stirrup_spacing_mm": 217,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C05（柱箍筋间距限值）"
+  },
+  {
+    "case_id": "MC173",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 600,
+      "section_depth_mm": 587,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 1.99,
+      "stirrup_spacing_mm": 246,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C05（柱箍筋间距限值）"
+  },
+  {
+    "case_id": "MC174",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 326,
+      "section_depth_mm": 447,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 1.94,
+      "stirrup_spacing_mm": 120,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C06（抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC175",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 546,
+      "section_depth_mm": 414,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.05,
+      "stirrup_spacing_mm": 174,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C06（抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC176",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 415,
+      "section_depth_mm": 519,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 3.92,
+      "stirrup_spacing_mm": 104,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C06（抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC177",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 392,
+      "section_depth_mm": 439,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 3.76,
+      "stirrup_spacing_mm": 294,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C02|C05（柱混凝土强度等级下限；柱箍筋间距限值）"
+  },
+  {
+    "case_id": "MC178",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 505,
+      "section_depth_mm": 335,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 4.74,
+      "stirrup_spacing_mm": 230,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C02|C04|C05|C06（柱混凝土强度等级下限；柱纵向钢筋配筋率上限/过密控制；柱箍筋间距限值；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC179",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 286,
+      "section_depth_mm": 466,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 2.79,
+      "stirrup_spacing_mm": 220,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01|C05|C06（柱最小边长要求；柱箍筋间距限值；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC180",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 244,
+      "section_depth_mm": 526,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 2.46,
+      "stirrup_spacing_mm": 265,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01|C02|C05（柱最小边长要求；柱混凝土强度等级下限；柱箍筋间距限值）"
+  },
+  {
+    "case_id": "MC181",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 356,
+      "section_depth_mm": 445,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 4.18,
+      "stirrup_spacing_mm": 236,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C04|C05（柱纵向钢筋配筋率上限/过密控制；柱箍筋间距限值）"
+  },
+  {
+    "case_id": "MC182",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 295,
+      "section_depth_mm": 408,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 4.7,
+      "stirrup_spacing_mm": 121,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01|C04（柱最小边长要求；柱纵向钢筋配筋率上限/过密控制）"
+  },
+  {
+    "case_id": "MC183",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 202,
+      "section_depth_mm": 494,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 4.74,
+      "stirrup_spacing_mm": 190,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01|C04|C06（柱最小边长要求；柱纵向钢筋配筋率上限/过密控制；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC184",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 241,
+      "section_depth_mm": 519,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 4.34,
+      "stirrup_spacing_mm": 117,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01|C04（柱最小边长要求；柱纵向钢筋配筋率上限/过密控制）"
+  },
+  {
+    "case_id": "MC185",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 250,
+      "section_depth_mm": 485,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 5.32,
+      "stirrup_spacing_mm": 253,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01|C04|C05|C06（柱最小边长要求；柱纵向钢筋配筋率上限/过密控制；柱箍筋间距限值；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC186",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 413,
+      "section_depth_mm": 470,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 0.96,
+      "stirrup_spacing_mm": 292,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C02|C03|C05|C06（柱混凝土强度等级下限；柱纵向钢筋配筋率下限；柱箍筋间距限值；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC187",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 1.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC188",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 1.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC189",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 1.0,
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC190",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 1.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC191",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 1.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC192",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 4.0,
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC193",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 4.0,
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC194",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 1.0,
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC195",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 525,
+      "section_depth_mm": 334,
+      "concrete_grade": null,
+      "longitudinal_rebar_ratio_percent": 2.33,
+      "stirrup_spacing_mm": 181,
+      "seismic_grade": 3
+    },
+    "missing_fields": "concrete_grade",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC196",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 328,
+      "section_depth_mm": 480,
+      "concrete_grade": "C50",
+      "longitudinal_rebar_ratio_percent": 1.22,
+      "stirrup_spacing_mm": 137,
+      "seismic_grade": 4
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC197",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 329,
+      "section_depth_mm": 488,
+      "concrete_grade": "C40",
+      "longitudinal_rebar_ratio_percent": null,
+      "stirrup_spacing_mm": 99,
+      "seismic_grade": 1
+    },
+    "missing_fields": "longitudinal_rebar_ratio_percent",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC198",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 559,
+      "section_depth_mm": 496,
+      "concrete_grade": "C45",
+      "longitudinal_rebar_ratio_percent": null,
+      "stirrup_spacing_mm": 88,
+      "seismic_grade": 1
+    },
+    "missing_fields": "longitudinal_rebar_ratio_percent",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC199",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 396,
+      "section_depth_mm": 464,
+      "concrete_grade": null,
+      "longitudinal_rebar_ratio_percent": 2.43,
+      "stirrup_spacing_mm": 63,
+      "seismic_grade": 2
+    },
+    "missing_fields": "concrete_grade",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC200",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 352,
+      "section_depth_mm": 475,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.51,
+      "stirrup_spacing_mm": 62,
+      "seismic_grade": 2
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC201",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4202,
+      "thickness_mm": 120,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 200,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S05（楼板跨厚比限值）"
+  },
+  {
+    "case_id": "MC202",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8110,
+      "section_width_mm": 250,
+      "section_height_mm": 450,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 90,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B04（梁跨高比限值）"
+  },
+  {
+    "case_id": "MC203",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 0.99,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C03（柱纵向钢筋配筋率下限）"
+  },
+  {
+    "case_id": "MC204",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3600,
+      "thickness_mm": 130,
+      "concrete_grade": "C35",
+      "environment_class": "III",
+      "cover_mm": 40,
+      "rebar_spacing_mm": 150,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC205",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC206",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 350,
+      "section_depth_mm": 350,
+      "concrete_grade": "C40",
+      "longitudinal_rebar_ratio_percent": 1.5,
+      "stirrup_spacing_mm": 180,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC207",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3500,
+      "thickness_mm": 129,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 200,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S08（高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC208",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6000,
+      "section_width_mm": 199,
+      "section_height_mm": 500,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 80,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B02（框架梁截面宽度下限）"
+  },
+  {
+    "case_id": "MC209",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 299,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 1.5,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01（柱最小边长要求）"
+  },
+  {
+    "case_id": "MC210",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3600,
+      "thickness_mm": 140,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 180,
+      "seismic_intensity": null
+    },
+    "missing_fields": "seismic_intensity",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC211",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC212",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4200,
+      "thickness_mm": 119,
+      "concrete_grade": "C20",
+      "environment_class": "IIb",
+      "cover_mm": 34,
+      "rebar_spacing_mm": 260,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S01|S04|S05|S06|S07|S08（住宅楼板最小厚度要求；楼板混凝土强度等级下限；楼板跨厚比限值；IIb等耐久环境保护层厚度要求；楼板钢筋间距限值；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC213",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 5000,
+      "thickness_mm": 139,
+      "concrete_grade": "C25",
+      "environment_class": "IIa",
+      "cover_mm": 25,
+      "rebar_spacing_mm": 180,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S02|S05（屋面楼板最小厚度要求；楼板跨厚比限值）"
+  },
+  {
+    "case_id": "MC214",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 5300,
+      "thickness_mm": 149,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 25,
+      "rebar_spacing_mm": 180,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S03|S05（停车楼板最小厚度要求；楼板跨厚比限值）"
+  },
+  {
+    "case_id": "MC215",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3600,
+      "thickness_mm": 130,
+      "concrete_grade": "C30",
+      "environment_class": "IIb",
+      "cover_mm": 34,
+      "rebar_spacing_mm": 160,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S06（IIb等耐久环境保护层厚度要求）"
+  },
+  {
+    "case_id": "MC216",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 4300,
+      "thickness_mm": 129,
+      "concrete_grade": "C30",
+      "environment_class": "IIa",
+      "cover_mm": 30,
+      "rebar_spacing_mm": 160,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S03|S08（停车楼板最小厚度要求；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC217",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4550,
+      "thickness_mm": 130,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 35,
+      "rebar_spacing_mm": 250,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC218",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4552,
+      "thickness_mm": 130,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 35,
+      "rebar_spacing_mm": 250,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S05（楼板跨厚比限值）"
+  },
+  {
+    "case_id": "MC219",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3600,
+      "thickness_mm": 130,
+      "concrete_grade": "C30",
+      "environment_class": "IIa",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 160,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC220",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3600,
+      "thickness_mm": 120,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 160,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC221",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": null,
+      "span_mm": 3600,
+      "thickness_mm": 130,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 160,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "use_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC222",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3600,
+      "thickness_mm": 130,
+      "concrete_grade": "C30",
+      "environment_class": null,
+      "cover_mm": 20,
+      "rebar_spacing_mm": 160,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "environment_class",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC223",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3600,
+      "thickness_mm": 130,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 79,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S07（楼板钢筋间距限值）"
+  },
+  {
+    "case_id": "MC224",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3600,
+      "thickness_mm": 130,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 251,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S07（楼板钢筋间距限值）"
+  },
+  {
+    "case_id": "MC225",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4200,
+      "thickness_mm": 150,
+      "concrete_grade": "C35",
+      "environment_class": "III",
+      "cover_mm": 25,
+      "rebar_spacing_mm": 180,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC226",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4500,
+      "thickness_mm": 150,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 35,
+      "rebar_spacing_mm": 250,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC227",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 5000,
+      "thickness_mm": 128,
+      "concrete_grade": "C20",
+      "environment_class": "IIb",
+      "cover_mm": 30,
+      "rebar_spacing_mm": 260,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S02|S04|S05|S06|S07|S08（屋面楼板最小厚度要求；楼板混凝土强度等级下限；楼板跨厚比限值；IIb等耐久环境保护层厚度要求；楼板钢筋间距限值；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC228",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B06（抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC229",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 220,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B05（梁箍筋间距限值）"
+  },
+  {
+    "case_id": "MC230",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 220,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B05|B06（梁箍筋间距限值；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC231",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8090,
+      "section_width_mm": 250,
+      "section_height_mm": 449,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 90,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01|B04（框架梁截面高度下限；梁跨高比限值）"
+  },
+  {
+    "case_id": "MC232",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 6500,
+      "section_width_mm": 199,
+      "section_height_mm": 500,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B02|B03|B06（框架梁截面宽度下限；梁混凝土强度等级下限；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC233",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC234",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8101,
+      "section_width_mm": 220,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B04（梁跨高比限值）"
+  },
+  {
+    "case_id": "MC235",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC236",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": null,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 3
+    },
+    "missing_fields": "section_height_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC237",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": null,
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 3
+    },
+    "missing_fields": "concrete_grade",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC238",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 199,
+      "section_height_mm": 500,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B02（框架梁截面宽度下限）"
+  },
+  {
+    "case_id": "MC239",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7000,
+      "section_width_mm": 250,
+      "section_height_mm": 449,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01（框架梁截面高度下限）"
+  },
+  {
+    "case_id": "MC240",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7000,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B03（梁混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC241",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7000,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC242",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7000,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 101,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B06（抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC243",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 9500,
+      "section_width_mm": 260,
+      "section_height_mm": 500,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 240,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B04|B05|B06（梁跨高比限值；梁箍筋间距限值；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC244",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C06（抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC245",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 220,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C05（柱箍筋间距限值）"
+  },
+  {
+    "case_id": "MC246",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 220,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C05|C06（柱箍筋间距限值；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC247",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 1.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC248",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 299,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01（柱最小边长要求）"
+  },
+  {
+    "case_id": "MC249",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 0.99,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C03（柱纵向钢筋配筋率下限）"
+  },
+  {
+    "case_id": "MC250",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 4.01,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C04（柱纵向钢筋配筋率上限/过密控制）"
+  },
+  {
+    "case_id": "MC251",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": null,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "longitudinal_rebar_ratio_percent",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC252",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": null,
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "concrete_grade",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC253",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC254",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 101,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C06（抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC255",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 350,
+      "section_depth_mm": 350,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 4.2,
+      "stirrup_spacing_mm": 220,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C02|C04|C05|C06（柱混凝土强度等级下限；柱纵向钢筋配筋率上限/过密控制；柱箍筋间距限值；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC256",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 280,
+      "section_depth_mm": 420,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01|C02（柱最小边长要求；柱混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC257",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 4.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC258",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC259",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 280,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 0.9,
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01|C03|C06（柱最小边长要求；柱纵向钢筋配筋率下限；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC260",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 6000,
+      "thickness_mm": 120,
+      "concrete_grade": "C20",
+      "environment_class": "IIb",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 320,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S03|S04|S05|S06|S07|S08（停车楼板最小厚度要求；楼板混凝土强度等级下限；楼板跨厚比限值；IIb等耐久环境保护层厚度要求；楼板钢筋间距限值；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC261",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4700,
+      "thickness_mm": 130,
+      "concrete_grade": "C30",
+      "environment_class": "IIb",
+      "cover_mm": 30,
+      "rebar_spacing_mm": 251,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S05|S06|S07（楼板跨厚比限值；IIb等耐久环境保护层厚度要求；楼板钢筋间距限值）"
+  },
+  {
+    "case_id": "MC262",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4901,
+      "thickness_mm": 140,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 200,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S05（楼板跨厚比限值）"
+  },
+  {
+    "case_id": "MC263",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 5251,
+      "thickness_mm": 150,
+      "concrete_grade": "C30",
+      "environment_class": "IIb",
+      "cover_mm": 34,
+      "rebar_spacing_mm": 200,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S05|S06（楼板跨厚比限值；IIb等耐久环境保护层厚度要求）"
+  },
+  {
+    "case_id": "MC264",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3900,
+      "thickness_mm": 129,
+      "concrete_grade": "C20",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 200,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S04|S08（楼板混凝土强度等级下限；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC265",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": null,
+      "thickness_mm": 118,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 200,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "span_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01|S01（关键输入字段缺失，需补充信息；住宅楼板最小厚度要求）"
+  },
+  {
+    "case_id": "MC266",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3600,
+      "thickness_mm": null,
+      "concrete_grade": "C30",
+      "environment_class": "IIb",
+      "cover_mm": 35,
+      "rebar_spacing_mm": 200,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "thickness_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC267",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4550,
+      "thickness_mm": 130,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 35,
+      "rebar_spacing_mm": 250,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC268",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4551,
+      "thickness_mm": 130,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 35,
+      "rebar_spacing_mm": 250,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S05（楼板跨厚比限值）"
+  },
+  {
+    "case_id": "MC269",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4200,
+      "thickness_mm": 129,
+      "concrete_grade": "C25",
+      "environment_class": "IIa",
+      "cover_mm": 25,
+      "rebar_spacing_mm": 180,
+      "seismic_intensity": 9
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S02|S08（屋面楼板最小厚度要求；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC270",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 5250,
+      "thickness_mm": 150,
+      "concrete_grade": "C20",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 200,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S04（楼板混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC271",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4900,
+      "thickness_mm": 140,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 35,
+      "rebar_spacing_mm": 80,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC272",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 4300,
+      "thickness_mm": 129,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 200,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S03|S08（停车楼板最小厚度要求；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC273",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 9000,
+      "section_width_mm": 199,
+      "section_height_mm": 449,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 250,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01|B02|B03|B04|B05|B06（框架梁截面高度下限；框架梁截面宽度下限；梁混凝土强度等级下限；梁跨高比限值；梁箍筋间距限值；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC274",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC275",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8101,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 101,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B04|B06（梁跨高比限值；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC276",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 201,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B05（梁箍筋间距限值）"
+  },
+  {
+    "case_id": "MC277",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 201,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B05|B06（梁箍筋间距限值；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC278",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC279",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B03|B06（梁混凝土强度等级下限；抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC280",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8083,
+      "section_width_mm": 220,
+      "section_height_mm": 449,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B01|B04（框架梁截面高度下限；梁跨高比限值）"
+  },
+  {
+    "case_id": "MC281",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8101,
+      "section_width_mm": 199,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B02|B04（框架梁截面宽度下限；梁跨高比限值）"
+  },
+  {
+    "case_id": "MC282",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8000,
+      "section_width_mm": 240,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC283",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8000,
+      "section_width_mm": 240,
+      "section_height_mm": 500,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B03（梁混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC284",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8000,
+      "section_width_mm": 240,
+      "section_height_mm": null,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 1
+    },
+    "missing_fields": "section_height_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC285",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 9000,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 101,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B06（抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC286",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 299,
+      "section_depth_mm": 299,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 0.8,
+      "stirrup_spacing_mm": 220,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01|C02|C03|C05|C06（柱最小边长要求；柱混凝土强度等级下限；柱纵向钢筋配筋率下限；柱箍筋间距限值；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC287",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 4.01,
+      "stirrup_spacing_mm": 101,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C02|C04|C06（柱混凝土强度等级下限；柱纵向钢筋配筋率上限/过密控制；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC288",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 1.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC289",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 201,
+      "seismic_grade": 3
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C05（柱箍筋间距限值）"
+  },
+  {
+    "case_id": "MC290",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 201,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C05|C06（柱箍筋间距限值；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC291",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC292",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 0.99,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C02|C03（柱混凝土强度等级下限；柱纵向钢筋配筋率下限）"
+  },
+  {
+    "case_id": "MC293",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 4.01,
+      "stirrup_spacing_mm": 101,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C04|C06（柱纵向钢筋配筋率上限/过密控制；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC294",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 299,
+      "section_depth_mm": 360,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 201,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01|C05|C06（柱最小边长要求；柱箍筋间距限值；抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC295",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 4.0,
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC296",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": null,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "longitudinal_rebar_ratio_percent",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC297",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C02（柱混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC298",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4201,
+      "thickness_mm": 120,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 150,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S05（楼板跨厚比限值）"
+  },
+  {
+    "case_id": "MC299",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4200,
+      "thickness_mm": 129,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 150,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S02|S08（屋面楼板最小厚度要求；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC300",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 5251,
+      "thickness_mm": 150,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 150,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S05（楼板跨厚比限值）"
+  },
+  {
+    "case_id": "MC301",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4200,
+      "thickness_mm": 120,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 34,
+      "rebar_spacing_mm": 150,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S06（IIb等耐久环境保护层厚度要求）"
+  },
+  {
+    "case_id": "MC302",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": null,
+      "thickness_mm": 120,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 150,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "span_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC303",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": null,
+      "span_mm": 4200,
+      "thickness_mm": 130,
+      "concrete_grade": "C25",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 150,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "use_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC304",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3600,
+      "thickness_mm": 130,
+      "concrete_grade": "C30",
+      "environment_class": null,
+      "cover_mm": 20,
+      "rebar_spacing_mm": 150,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "environment_class",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC305",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "停车",
+      "span_mm": 4000,
+      "thickness_mm": 129,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 150,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S03|S08（停车楼板最小厚度要求；高烈度区楼板厚度/构造加强要求）"
+  },
+  {
+    "case_id": "MC306",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 4200,
+      "thickness_mm": 120,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 35,
+      "rebar_spacing_mm": 250,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC307",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "屋面",
+      "span_mm": 4900,
+      "thickness_mm": 140,
+      "concrete_grade": "C25",
+      "environment_class": "IIb",
+      "cover_mm": 35,
+      "rebar_spacing_mm": 250,
+      "seismic_intensity": 8
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC308",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3600,
+      "thickness_mm": 130,
+      "concrete_grade": "C30",
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 251,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "S07（楼板钢筋间距限值）"
+  },
+  {
+    "case_id": "MC309",
+    "component_type": "楼板",
+    "bim_derived_inputs": {
+      "use_type": "住宅",
+      "span_mm": 3600,
+      "thickness_mm": 130,
+      "concrete_grade": null,
+      "environment_class": "I",
+      "cover_mm": 20,
+      "rebar_spacing_mm": 150,
+      "seismic_intensity": 7
+    },
+    "missing_fields": "concrete_grade",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC310",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8101,
+      "section_width_mm": 220,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B04（梁跨高比限值）"
+  },
+  {
+    "case_id": "MC311",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 101,
+      "seismic_grade": 1
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B06（抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC312",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 101,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B06（抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC313",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B06（抗震框架梁箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC314",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": null
+    },
+    "missing_fields": "seismic_grade",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC315",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": null,
+      "section_width_mm": 250,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "span_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC316",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": null,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "section_width_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC317",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 199,
+      "section_height_mm": 500,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B02（框架梁截面宽度下限）"
+  },
+  {
+    "case_id": "MC318",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC319",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC320",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C25",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "B03（梁混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC321",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": "框架梁",
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": null,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "concrete_grade",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC322",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 299,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C01（柱最小边长要求）"
+  },
+  {
+    "case_id": "MC323",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 0.99,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C03（柱纵向钢筋配筋率下限）"
+  },
+  {
+    "case_id": "MC324",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 4.01,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C04（柱纵向钢筋配筋率上限/过密控制）"
+  },
+  {
+    "case_id": "MC325",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 101,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C06（抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC326",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C06（抗震柱箍筋加密/加严要求）"
+  },
+  {
+    "case_id": "MC327",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": null
+    },
+    "missing_fields": "seismic_grade",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC328",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": null,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "section_depth_mm",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC329",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": null,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "longitudinal_rebar_ratio_percent",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC330",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 1.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC331",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 4.0,
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 4
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "APPROVE",
+    "expert_consensus_triggered_rules": ""
+  },
+  {
+    "case_id": "MC332",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C25",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "",
+    "expert_consensus_verdict": "REJECT",
+    "expert_consensus_triggered_rules": "C02（柱混凝土强度等级下限）"
+  },
+  {
+    "case_id": "MC333",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": "矩形柱",
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": null,
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "concrete_grade",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC334",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 8100,
+      "section_width_mm": 200,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC335",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 7200,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 1
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC336",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 7000,
+      "section_width_mm": 240,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 3
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC337",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 7000,
+      "section_width_mm": 240,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 4
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC338",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 9000,
+      "section_width_mm": 260,
+      "section_height_mm": 500,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC339",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 7800,
+      "section_width_mm": 260,
+      "section_height_mm": 520,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 80,
+      "seismic_grade": 1
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC340",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 8400,
+      "section_width_mm": 220,
+      "section_height_mm": 560,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC341",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 5400,
+      "section_width_mm": 220,
+      "section_height_mm": 450,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC342",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 7600,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 1
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC343",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 7600,
+      "section_width_mm": 250,
+      "section_height_mm": 500,
+      "concrete_grade": "C30",
+      "stirrup_spacing_mm": 180,
+      "seismic_grade": 4
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC344",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 6500,
+      "section_width_mm": 300,
+      "section_height_mm": 600,
+      "concrete_grade": "C40",
+      "stirrup_spacing_mm": 90,
+      "seismic_grade": 2
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC345",
+    "component_type": "梁",
+    "bim_derived_inputs": {
+      "beam_type": null,
+      "span_mm": 8000,
+      "section_width_mm": 240,
+      "section_height_mm": 500,
+      "concrete_grade": "C35",
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "beam_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC346",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 300,
+      "section_depth_mm": 300,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 1.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC347",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 4.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 1
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC348",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 150,
+      "seismic_grade": 3
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC349",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 200,
+      "seismic_grade": 4
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC350",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 500,
+      "section_depth_mm": 500,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 2.5,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC351",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 450,
+      "section_depth_mm": 450,
+      "concrete_grade": "C40",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 80,
+      "seismic_grade": 1
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC352",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 420,
+      "section_depth_mm": 420,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 2.5,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC353",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 300,
+      "section_depth_mm": 450,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC354",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 1
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC355",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 400,
+      "section_depth_mm": 400,
+      "concrete_grade": "C30",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 180,
+      "seismic_grade": 4
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC356",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 360,
+      "section_depth_mm": 420,
+      "concrete_grade": "C35",
+      "longitudinal_rebar_ratio_percent": 2.2,
+      "stirrup_spacing_mm": 100,
+      "seismic_grade": 2
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  },
+  {
+    "case_id": "MC357",
+    "component_type": "柱",
+    "bim_derived_inputs": {
+      "column_type": null,
+      "section_width_mm": 600,
+      "section_depth_mm": 600,
+      "concrete_grade": "C45",
+      "longitudinal_rebar_ratio_percent": 2.0,
+      "stirrup_spacing_mm": 80,
+      "seismic_grade": 1
+    },
+    "missing_fields": "column_type",
+    "expert_consensus_verdict": "NEED_MORE_INFO",
+    "expert_consensus_triggered_rules": "G01（关键输入字段缺失，需补充信息）"
+  }
+]

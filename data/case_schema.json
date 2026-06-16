@@ -1,0 +1,11 @@
+{
+  "description": "Public BIM-derived structural compliance benchmark with final expert-consensus labels.",
+  "fields": {
+    "case_id": "Stable public case identifier.",
+    "component_type": "Structural component family, e.g., slab, beam, or column.",
+    "bim_derived_inputs": "Normalized numerical and categorical fields exported from BIM-derived records; missing values are represented as null when available.",
+    "missing_fields": "Fields treated as absent or insufficient for verdict calibration.",
+    "expert_consensus_verdict": "Final expert-consensus label in the JSON release: APPROVE, REJECT, or NEED_MORE_INFO. The paper may typeset the third label as NEED-MORE-INFO; this is the same verdict class.",
+    "expert_consensus_triggered_rules": "Rule-family labels supporting the final consensus verdict."
+  }
+}
