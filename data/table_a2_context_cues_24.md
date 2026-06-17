@@ -1,6 +1,6 @@
-# Table A2. Author-Composed Context Cues
+# Table A2. Expert-Provided Context Cues
 
-These 24 author-composed context cues were supplied to the Reviewer prompt together with retrieved evidence when context-cue augmentation is enabled.
+These 24 expert-provided context cues were supplied to the Reviewer prompt together with retrieved evidence when context-cue augmentation is enabled. In the paper's cue-budget sensitivity experiment, the 8-cue setting uses a representative high-priority subset; the larger 16- and 24-cue settings add secondary component and applicability coverage. The 8- and 16-cue settings are protocol-defined subsets, not simply the first 8 or 16 rows of this table.
 
 | Cue ID | Component | Clause-family pointer | Source hint | Chinese context cue | English paraphrase |
 |---|---|---|---|---|---|
